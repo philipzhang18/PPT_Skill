@@ -1,0 +1,3 @@
+"""
+McKinsey Style Core Module
+"""

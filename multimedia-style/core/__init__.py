@@ -1,0 +1,3 @@
+"""
+Multimedia Style Core Module
+"""
